@@ -73,11 +73,6 @@ internal class TcpPacket {
         byte cmd = packet[2];
         string data = Encoding.UTF8.GetString(packet[5..]);
 
-
-
-
-
-
         return new TcpPacket {
             Version = version,
             StatusCode = status,
